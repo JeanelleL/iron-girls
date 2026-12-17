@@ -108,7 +108,7 @@ const LENSES = {
   },
   critique: {
     label: "The Critique",
-    kicker: "Equality measured by a male yardstick?",
+    kicker: "Equality on male terms",
     body: `<p>Many feminist scholars argue that the Iron Girl ideal defined equality as <strong>women doing men's work</strong>. It rarely asked men to share women's work. Most Chinese women in fact stayed in traditionally "female" fields such as textiles, and housework never appears in images like this.</p>
            <p>Accounts of the movement also describe work that exceeded many women's physical capacity, with lasting physical and gynecological harm.</p>`,
     spots: [
@@ -128,7 +128,7 @@ const LENSES = {
   },
   empowerment: {
     label: "Empowerment",
-    kicker: "A door that had been closed",
+    kicker: "New opportunities and recognition",
     body: `<p>For some women the Iron Girl model was genuinely liberating. It gave them recognition, public roles, leadership (Guo Fenglian led Dazhai's Iron Girls as a teenager and later headed the village), and entry into work that had been closed to them.</p>
            <p>Some, like the memoirist Rae Yang, described the experience as empowering, and later writing was even nostalgic for a time when gender barriers at work could be crossed. As Wang Zheng argues, the meaning of "Iron Girls" changed drastically after Mao, from a symbol of <strong>"double liberation"</strong> to one of women's <strong>"masculinization."</strong></p>`,
     spots: [
@@ -145,7 +145,7 @@ const VERDICTS = [
   { max: 40, title: "More burden than liberation",
     text: "You see costs outweighing gains. Notice, though, that the harshest dismissals of the Iron Girls came in the 1980s, when the state was promoting femininity and domesticity again. Critiques have politics too." },
   { max: 60, title: "Both at once",
-    text: "This is where many historians now land. The campaign opened doors and set impossible standards at the same time, and the same woman could feel proud and exhausted. Holding both is not fence-sitting. It reflects the evidence." },
+    text: "This is where many historians now land. The campaign opened doors and set impossible standards at the same time, and the same woman could feel proud and exhausted. Holding both views reflects the complexity of the evidence." },
   { max: 80, title: "More liberation than burden",
     text: "You see real gains in recognition and opportunity. But remember the poster never shows the evening's housework, and work points were often unequal. Whose experience might your answer leave out?" },
   { max: 100, title: "Mostly empowerment",
