@@ -15,7 +15,7 @@ const POSTERS = [
     note: "An early statement of the promise: liberation comes through joining the productive workforce." },
   { id: "e12-370", year: 1953, date: "Jul. 1953", title: "We have the right to vote and to be elected",
     tags: ["politics"],
-    note: "Made for the first elections of local people's congresses. The woman proudly holds up her voter registration card." },
+    note: "Made for the elections of the first peasants' and workers' councils. The woman proudly holds up her voter registration card." },
   { id: "e39-153", year: 1954, date: "May 1954", title: "Let mother be at ease to do a good job in production (The children are in day care)",
     designer: "Xin Liliang", tags: ["home"],
     note: "Day care frees mothers to work just like fathers. The collection's curators note that fathers are evidently not expected to do any household chores." },
@@ -30,10 +30,10 @@ const POSTERS = [
     note: "A Great Leap Forward celebration of women as laborers." },
   { id: "e15-828", year: 1960, date: "Aug. 1960", title: "Mama comes on a tractor",
     tags: ["machines", "home"],
-    note: "Motherhood and machinery in one frame. The tractor is a Czechoslovak Zetor 25K. Curators note that in reality the tractor operator usually was a man." },
+    note: "Motherhood and machinery in one frame. The tractor is a Czechoslovak Zetor 25K. As the collection's \"Working Women\" essay notes, in reality the tractor operator usually was a man." },
   { id: "e13-904", year: 1962, date: "Jul. 1962", title: "Women's militia",
     tags: ["militia"],
-    note: "Women under arms. Militia images grew more common through the 1960s." },
+    note: "Women under arms. The women's militia was another arena where women were shown taking on traditionally male roles." },
   { id: "e15-377", year: 1972, date: "ca. 1972", title: "Productive labor is the most glorious, women can also become heroes, giving birth to boys or girls is all the same…",
     tags: ["labor", "home", "politics"],
     note: "Published by a municipal family-planning committee. Women's heroism at work is tied directly to state birth policy." },
@@ -54,7 +54,7 @@ const POSTERS = [
     note: "A night-shift stonecutter beneath a banner reading \"In agriculture, learn from Dazhai.\" This is the archetypal Iron Girl image." },
   { id: "e13-427", year: 1975, date: "Aug. 1975", title: "Bombard the \"Classic of Women\"",
     designer: "Feng Youkang", tags: ["politics"],
-    note: "From the 1974–75 campaign criticizing Confucius. Old Confucian conduct books for girls are attacked as feudal." },
+    note: "From the campaign to \"Criticize Lin Biao, Criticize Confucius\" (1973–76). The Classic of Women, an old conduct book for girls, is attacked as feudal." },
   { id: "e17-220", year: 1975, date: "Nov. 1975", title: "Woman's shock brigade",
     designer: "Fu Changshun & Li Hongfei", tags: ["politics", "labor"],
     note: "Women paste up a wall newspaper headed \"Women hold up half the sky\" while painting the slogan \"Criticize the teachings of Confucius and Mencius.\"" },
@@ -98,6 +98,7 @@ const LENSES = {
     label: "The State",
     kicker: "What the poster wants you to see",
     body: `<p>Posters like this were produced in very large print runs as models to imitate. The message is simple: under socialism, a woman can do <em>anything</em> a man can, including splitting rock by lamplight to remake the landscape.</p>
+           <p>But "the state" was not one voice. Wang Zheng shows that feminists inside the Party-state, such as the editors of <em>Women of China</em>, deliberately pictured women breaking gender barriers at work as part of a project of women's "double liberation" from gender and class oppression.</p>
            <p>The caption borrows the slogan attributed to Mao, <strong>"Women hold up half the sky,"</strong> and the banner behind her points to the national model village of Dazhai, home of the original Iron Girls.</p>`,
     spots: [
       { x: 36, y: 13, t: "The raised hammer", d: "Strength and action. She is in mid-strike, not posing." },
@@ -120,17 +121,16 @@ const LENSES = {
     label: "Lived Memory",
     kicker: "What women remembered",
     body: `<p>Oral histories complicate both the poster and its critics. In Gail Hershatter's interviews with 72 rural women in Shaanxi, women dated their lives by marriages, births and deaths rather than by political campaigns, so "campaign time" and "household time" ran side by side.</p>
-           <p>They remembered the <strong>disputes over unequal work points</strong>, the field labor and the household chores that followed it, alongside real pride in being recognized.</p>`,
+           <p>Their stories include <strong>disputes over unequal work points</strong>, field labor and the household routines that followed it, alongside moments of pride.</p>`,
     spots: [
-      { x: 56, y: 23, t: "Her calm smile", d: "The poster shows no fatigue. Memoirs and interviews remember both exhaustion and pride." },
-      { x: 62, y: 48, t: "The white apron", d: "A trace of the domestic sphere tucked into a scene of heavy labor." }
+      { x: 56, y: 23, t: "Her calm smile", d: "The poster shows no fatigue. Memoirs and interviews remember both exhaustion and pride." }
     ]
   },
   empowerment: {
     label: "Empowerment",
     kicker: "A door that had been closed",
-    body: `<p>For some women the Iron Girl model was genuinely liberating. It gave them recognition, public roles, leadership (Guo Fenglian led Dazhai's Iron Girls at 17 and later headed the village), and entry into work that had been closed to them.</p>
-           <p>Some, like the memoirist Rae Yang, described the experience as empowering, and later writing was even nostalgic for a time when gender barriers at work could be crossed. As Wang Zheng notes, the meaning of "Iron Girls" changed drastically after Mao, from a symbol of <strong>"double liberation"</strong> to one of women's <strong>"masculinization."</strong></p>`,
+    body: `<p>For some women the Iron Girl model was genuinely liberating. It gave them recognition, public roles, leadership (Guo Fenglian led Dazhai's Iron Girls as a teenager and later headed the village), and entry into work that had been closed to them.</p>
+           <p>Some, like the memoirist Rae Yang, described the experience as empowering, and later writing was even nostalgic for a time when gender barriers at work could be crossed. As Wang Zheng argues, the meaning of "Iron Girls" changed drastically after Mao, from a symbol of <strong>"double liberation"</strong> to one of women's <strong>"masculinization."</strong></p>`,
     spots: [
       { x: 55, y: 30, t: "Center of the frame", d: "The young woman, not a male cadre, is the hero of this picture." },
       { x: 85, y: 55, t: "A remade landscape", d: "Her labor literally reshapes the world, a public and visible kind of value." }
