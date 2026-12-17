@@ -1,5 +1,5 @@
 /* =========================================================
-   Holding Up Half the Sky? : interactions
+   The Weight of Half the Sky : interactions
    ========================================================= */
 (() => {
   const $ = (s, el = document) => el.querySelector(s);

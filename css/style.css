@@ -1,5 +1,5 @@
 /* =========================================================
-   Holding Up Half the Sky? : exhibition styles
+   The Weight of Half the Sky : exhibition styles
    ========================================================= */
 :root {
   --paper: #f5efe3;
@@ -116,7 +116,7 @@ small { font-size: .55em; font-family: var(--sans); font-weight: 500; color: var
   font-size: clamp(3rem, 10vw, 7.5rem); font-weight: 800; letter-spacing: -.03em; line-height: .95;
   margin-bottom: 1.5rem; text-shadow: 0 6px 40px rgba(0,0,0,.5);
 }
-.hero__title .q { color: var(--red); display: inline-block; animation: wobble 3.5s ease-in-out infinite; transform-origin: 50% 80%; }
+.hero__title .q { color: var(--red); }
 @keyframes wobble { 0%,100% { transform: rotate(0); } 50% { transform: rotate(10deg); } }
 .hero__sub { font-family: var(--serif); font-size: clamp(1.1rem, 2.2vw, 1.5rem); color: #e9dfcf; max-width: 640px; margin: 0 auto 2.2rem; }
 

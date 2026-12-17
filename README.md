@@ -1,4 +1,4 @@
-# Holding Up Half the Sky? — The Iron Girls of Mao's China
+# The Weight of Half the Sky — The Iron Girls of Mao's China
 
 An interactive virtual exhibition for a Chinese cultural studies final project, by Jeanelle L.
 
